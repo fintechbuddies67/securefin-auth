@@ -75,7 +75,7 @@ def valid_username(username):
     return bool(USERNAME_PATTERN.match(username or ""))
 
 def valid_password(password):
-    if not password or len(password) < 8:
+    if not password or len(password) < 12:
         return False
     has_letter = any(c.isalpha() for c in password)
     has_number = any(c.isdigit() for c in password)
@@ -108,7 +108,7 @@ def register():
             flash("Username must be 3-20 characters: letters, numbers, underscore.")
             return redirect(url_for("register"))
         if not valid_password(password):
-            flash("Password must be at least 8 characters and include a letter and a number.")
+            flash("Password must be at least 12 characters and include a letter and a number.")
             return redirect(url_for("register"))
         
         password_hash = bcrypt.generate_password_hash(password, 12).decode("utf-8")
