@@ -1,0 +1,17 @@
+commit ef9a2ade78f80d4a2a20c118fced9145c678e88c
+Author: Khairunnajla Khairani <0379661@sd.taylors.edu.my>
+Date:   Tue Jul 14 22:10:44 2026 +0800
+
+    feat: implement authentication module (register, login, MFA, RBAC)
+
+commit 267b280152834f77fdec90d18f19bc5fa42bf686
+Author: Khairunnajla Khairani <0379661@sd.taylors.edu.my>
+Date:   Tue Jul 14 22:10:30 2026 +0800
+
+    feat: add HTML templates for auth pages and dashboard
+
+commit 8928d729ed2c996942db405d776137d026d732ed
+Author: Khairunnajla Khairani <0379661@sd.taylors.edu.my>
+Date:   Tue Jul 14 22:09:03 2026 +0800
+
+    chore: add gitignore and admin helper script
