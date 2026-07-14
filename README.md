@@ -88,7 +88,3 @@ to reach /admin receive HTTP 403 (access denied), logged in the audit trail.
 - Rate limiting and per-account lockout (5 attempts / 15 minutes)
 - Role-based access control enforced server-side
 - Audit logging of all authentication events
-
-## 7. AI-use declaration
-Any use of generative AI tools in producing this component is declared in the
-report appendix in accordance with Taylor's University policy.
