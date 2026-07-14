@@ -1,0 +1,18 @@
+<!doctype html>
+<html>
+<head><title>Two-factor</title></head>
+<body style="font-family:Arial; max-width:480px; margin:40px auto;">
+  <h1>Two-factor authentication</h1>
+  {% with messages = get_flashed_messages() %}
+    {% if messages %}{% for m in messages %}
+      <p style="background:#fde8ea; border:1px solid #b3122a; padding:8px;">{{ m }}</p>
+    {% endfor %}{% endif %}
+  {% endwith %}
+  <p>Enter the 6-digit code from Microsoft Authenticator.</p>
+  <form method="post">
+    <input name="code" inputmode="numeric" autocomplete="off" placeholder="123456" style="width:100%; padding:8px; margin:6px 0 14px;"><br>
+    <button type="submit" style="background:#b3122a; color:#fff; border:0; padding:10px 16px;">Verify</button>
+  </form>
+</body>
+</html>
+

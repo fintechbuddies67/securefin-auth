@@ -1,0 +1,20 @@
+<!doctype html>
+<html>
+<head><title>Log in</title></head>
+<body style="font-family:Arial; max-width:480px; margin:40px auto;">
+  <h1>Log in</h1>
+  {% with messages = get_flashed_messages() %}
+    {% if messages %}{% for m in messages %}
+      <p style="background:#fde8ea; border:1px solid #b3122a; padding:8px;">{{ m }}</p>
+    {% endfor %}{% endif %}
+  {% endwith %}
+  <form method="post">
+    <label>Username</label><br>
+    <input name="username" autocomplete="off" style="width:100%; padding:8px; margin:6px 0 14px;"><br>
+    <label>Password</label><br>
+    <input name="password" type="password" style="width:100%; padding:8px; margin:6px 0 14px;"><br>
+    <button type="submit" style="background:#b3122a; color:#fff; border:0; padding:10px 16px;">Log in</button>
+  </form>
+  <p><a href="/">Back</a></p>
+</body>
+</html>

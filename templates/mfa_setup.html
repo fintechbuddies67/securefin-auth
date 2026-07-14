@@ -1,0 +1,13 @@
+<!doctype html>
+<html>
+<head><title>Account created</title></head>
+<body style = "font-family: Arial; max-width: 480px; margin: 40px auto;">
+  <h1>Account created</h1>
+  <p>Hi <strong>{{ username }}</strong>, your account is ready.</p>
+  <p>Scan this QR code with Microsoft Authenticator:</p>
+  <img src = "data:image/png; base64, {{ qr_code }}" alt = "QR code">
+  <p> Or enter this secret manually: <strong>{{ secret }}</strong></p>
+  <p><a href = "/login">Continue to login</a></p>
+</body>
+</html>
+

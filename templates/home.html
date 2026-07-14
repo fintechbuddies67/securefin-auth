@@ -1,0 +1,14 @@
+<!doctype html>
+<html>
+<head><title>SecureFin</title></head>
+<body style = "font-family: Arial; max-width: 480px; margin: 40px auto;">
+  <h1 style = "color: #b3122a;">SecureFin Portal</h1>
+  {% if user %}
+    <p>You are logged in as <strong>{{ user }}</strong>.</p>
+    <p><a href = "/logout">Log out</a></p>
+  {% else %}
+    <p>Welcome to the SecureFin authentication demo.</p> 
+    <p><a href = "/login">Log in</a> &middot; <a href = "/register">Register</a></p>
+  {% endif %}
+</body>
+</html>
